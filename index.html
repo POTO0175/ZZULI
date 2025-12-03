@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>旅游搜索平台</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fas fa-globe-americas"></i>
+                <span>环游世界</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#"><i class="fas fa-home"></i> 首页</a></li>
+                <li><a href="#"><i class="fas fa-search"></i> 搜索</a></li>
+                <li><a href="#"><i class="fas fa-heart"></i> 收藏</a></li>
+                <li><a href="#"><i class="fas fa-user"></i> 我的账户</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- 主内容区 -->
+    <main>
+        <!-- 搜索区 -->
+        <section class="search-section">
+            <div class="search-container">
+                <h1>探索您梦想的旅行目的地</h1>
+                <p class="subtitle">搜索超过1000个目的地，找到最适合您的旅行方案</p>
+                
+                <div class="search-box">
+                    <div class="search-input-group">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <input type="text" id="destination" placeholder="输入目的地 (例如: 巴黎、东京、巴厘岛)">
+                    </div>
+                    
+                    <div class="search-filters">
+                        <div class="filter-group">
+                            <label for="budget"><i class="fas fa-wallet"></i> 预算</label>
+                            <select id="budget">
+                                <option value="">任何预算</option>
+                                <option value="low">经济型 (¥0-¥3000)</option>
+                                <option value="medium">中等 (¥3000-¥8000)</option>
+                                <option value="high">豪华 (¥8000+)</option>
+                            </select>
+                        </div>
+                        
+                        <div class="filter-group">
+                            <label for="duration"><i class="fas fa-calendar-alt"></i> 旅行时长</label>
+                            <select id="duration">
+                                <option value="">任何时长</option>
+                                <option value="short">短途 (1-3天)</option>
+                                <option value="medium">中途 (4-7天)</option>
+                                <option value="long">长途 (8天以上)</option>
+                            </select>
+                        </div>
+                        
+                        <div class="filter-group">
+                            <label for="type"><i class="fas fa-umbrella-beach"></i> 旅行类型</label>
+                            <select id="type">
+                                <option value="">任何类型</option>
+                                <option value="beach">海滩度假</option>
+                                <option value="mountain">登山徒步</option>
+                                <option value="city">城市观光</option>
+                                <option value="cultural">文化探索</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <button id="search-btn" class="search-button">
+                        <i class="fas fa-search"></i> 搜索旅行
+                    </button>
+                </div>
+                
+                <div class="popular-tags">
+                    <span>热门搜索:</span>
+                    <button class="tag" data-destination="巴黎">巴黎</button>
+                    <button class="tag" data-destination="东京">东京</button>
+                    <button class="tag" data-destination="巴厘岛">巴厘岛</button>
+                    <button class="tag" data-destination="马尔代夫">马尔代夫</button>
+                    <button class="tag" data-destination="纽约">纽约</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 搜索结果区 -->
+        <section class="results-section">
+            <div class="container">
+                <h2>推荐目的地</h2>
+                <div class="results-container" id="results-container">
+                    <!-- 动态加载搜索结果 -->
+                </div>
+                <div class="loading" id="loading">加载中...</div>
+            </div>
+        </section>
+
+        <!-- 功能特色区 -->
+        <section class="features-section">
+            <div class="container">
+                <h2>为什么选择我们</h2>
+                <div class="features">
+                    <div class="feature-card">
+                        <i class="fas fa-search-dollar"></i>
+                        <h3>智能搜索</h3>
+                        <p>根据您的预算和偏好智能推荐最适合的旅行方案</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-star"></i>
+                        <h3>真实评价</h3>
+                        <p>所有评价均来自真实游客，确保信息准确可靠</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-bolt"></i>
+                        <h3>快速比较</h3>
+                        <p>一键比较多个旅行方案，节省您的时间和精力</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>安全可靠</h3>
+                        <p>与信誉良好的旅行社合作，保障您的旅行安全</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>探索世界</h3>
+                <p>为您提供全球旅行目的地搜索和推荐服务，让每一次旅行都成为美好回忆。</p>
+            </div>
+            <div class="footer-section">
+                <h3>快速链接</h3>
+                <ul>
+                    <li><a href="#">关于我们</a></li>
+                    <li><a href="#">隐私政策</a></li>
+                    <li><a href="#">使用条款</a></li>
+                    <li><a href="#">联系我们</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>关注我们</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-weibo"></i></a>
+                    <a href="#"><i class="fab fa-weixin"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 世界旅游搜索平台.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

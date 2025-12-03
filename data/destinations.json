@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "巴黎浪漫之旅",
+    "location": "法国巴黎",
+    "description": "探索浪漫之都，参观埃菲尔铁塔、卢浮宫和香榭丽舍大街。",
+    "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34",
+    "price": 6800,
+    "duration": 5,
+    "type": "city",
+    "budget": "medium",
+    "tags": ["城市观光", "文化", "浪漫"]
+  },
+  {
+    "id": 2,
+    "name": "巴厘岛海滩度假",
+    "location": "印度尼西亚巴厘岛",
+    "description": "在美丽的海滩上放松身心，享受阳光、沙滩和清澈的海水。",
+    "image": "https://images.unsplash.com/photo-1537996194471-e657df975ab4",
+    "price": 5500,
+    "duration": 7,
+    "type": "beach",
+    "budget": "medium",
+    "tags": ["海滩", "放松", "热带"]
+  }
+]
